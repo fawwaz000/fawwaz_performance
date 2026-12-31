@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#222631"/>
+      <stop offset="55%" stop-color="#13161d"/>
+      <stop offset="100%" stop-color="#0b0d11"/>
+    </radialGradient>
+    <radialGradient id="rimGlow" cx="50%" cy="45%" r="48%">
+      <stop offset="0%" stop-color="#d4a359" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#000" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="bronze" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e5c17d"/>
+      <stop offset="32%" stop-color="#b68742"/>
+      <stop offset="68%" stop-color="#7c5624"/>
+      <stop offset="100%" stop-color="#d4a75e"/>
+    </linearGradient>
+    <linearGradient id="bronzeDark" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#9a6f33"/>
+      <stop offset="50%" stop-color="#5c3f18"/>
+      <stop offset="100%" stop-color="#8b622c"/>
+    </linearGradient>
+    <linearGradient id="barrel" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#2d323e"/>
+      <stop offset="45%" stop-color="#151820"/>
+      <stop offset="100%" stop-color="#0a0c10"/>
+    </linearGradient>
+    <linearGradient id="floor" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#1e222c" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#0a0c10" stop-opacity="0"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="400" rx="340" ry="340" fill="url(#rimGlow)"/>
+  <rect x="0" y="610" width="800" height="190" fill="url(#floor)"/>
+  <ellipse cx="400" cy="645" rx="215" ry="26" fill="#000" opacity="0.62"/>
+
+  <!-- Forged 6-Spoke Monoblock Wheel -->
+  <g transform="translate(400, 390)" filter="url(#shadow)">
+    <!-- Outer tire rim shadow / deep barrel -->
+    <circle r="245" fill="url(#barrel)" stroke="#3e4452" stroke-width="2"/>
+    <circle r="236" fill="none" stroke="url(#bronze)" stroke-width="18"/>
+    <circle r="225" fill="#12141a" stroke="#4a381e" stroke-width="3"/>
+    <!-- Inner lip chamfer highlight -->
+    <circle r="213" fill="none" stroke="#eac884" stroke-width="2" opacity="0.65"/>
+    <circle r="205" fill="#0e1015"/>
+    <!-- Subtle inner rotor silhouette -->
+    <circle r="158" fill="none" stroke="#252a35" stroke-width="32" opacity="0.55"/>
+
+    <!-- 6 sculpted concave spokes -->
+    <g id="spokes">
+      <g transform="rotate(0)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <g transform="rotate(60)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <g transform="rotate(120)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <g transform="rotate(180)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <g transform="rotate(240)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+      <g transform="rotate(300)">
+        <path d="M-24,-55 L-38,-212 L38,-212 L24,-55 Z" fill="url(#bronzeDark)"/>
+        <path d="M-16,-56 L-26,-212 L0,-214 L0,-56 Z" fill="url(#bronze)"/>
+        <path d="M0,-56 L0,-214 L18,-212 L12,-56 Z" fill="#8f662e" opacity="0.8"/>
+        <line x1="-18" y1="-64" x2="-27" y2="-206" stroke="#f5dfa8" stroke-width="1.5" opacity="0.5"/>
+      </g>
+    </g>
+
+    <!-- Hub bowl -->
+    <circle r="76" fill="#2c2112" stroke="url(#bronze)" stroke-width="5"/>
+    <circle r="66" fill="#171410"/>
+
+    <!-- 5 Lug pockets -->
+    <g fill="#080a0d" stroke="#806030" stroke-width="1.6">
+      <circle cx="0" cy="-47" r="10.5"/>
+      <circle cx="44.7" cy="-14.5" r="10.5"/>
+      <circle cx="27.6" cy="38" r="10.5"/>
+      <circle cx="-27.6" cy="38" r="10.5"/>
+      <circle cx="-44.7" cy="-14.5" r="10.5"/>
+    </g>
+    <g fill="#cbd5e1">
+      <circle cx="0" cy="-47" r="4"/>
+      <circle cx="44.7" cy="-14.5" r="4"/>
+      <circle cx="27.6" cy="38" r="4"/>
+      <circle cx="-27.6" cy="38" r="4"/>
+      <circle cx="-44.7" cy="-14.5" r="4"/>
+    </g>
+
+    <!-- Center cap -->
+    <circle r="29" fill="url(#bronze)" stroke="#3b2b14" stroke-width="2"/>
+    <circle r="22" fill="#111318" stroke="#e63946" stroke-width="2"/>
+    <path d="M-8,8 L-4,-8 L8,-8 L6,-3 L-1,-3 L-2,1 L5,1 L4,5 L-3,5 L-4,8 Z" fill="#f5f7fa"/>
+    <rect x="2" y="4" width="6" height="4" fill="#e63946"/>
+
+    <!-- Rim arc highlights -->
+    <path d="M-190,-145 A239,239 0 0,1 145,-190" fill="none" stroke="#fff4d6" stroke-width="2.5" opacity="0.55" stroke-linecap="round"/>
+    <path d="M190,145 A239,239 0 0,1 -60,231" fill="none" stroke="#e63946" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
+  </g>
+</svg>

@@ -1,0 +1,468 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Fawwaz Performance Shop — Motorsport Parts &amp; Tuning</title>
+  <meta name="description" content="Fawwaz Performance Shop — Browse, configure, and buy precision motorsport performance parts with instant demo checkout and payment." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Chakra+Petch:ital,wght@0,500;0,600;0,700;1,700&family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Ambient Announcement Bar -->
+  <div class="announcement-bar">
+    <div class="container announcement-inner">
+      <span class="pulse-dot"></span>
+      <span>Use code <strong>FAWWAZ10</strong> for 10% off &bull; <strong>TRACK15</strong> for 15% off over RM 3,000 &bull; Free express shipping with <strong>FREESHIP</strong></span>
+      <span class="demo-pill">DEMO STORE</span>
+    </div>
+  </div>
+
+  <!-- Sticky Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a href="#top" class="brand" aria-label="Fawwaz Performance Shop Home">
+        <div class="brand-mark">
+          <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+            <path d="M4 28L10 8H32L29.5 14H15L13.5 19H25L22.5 25H11.5L10.5 28H4Z" fill="currentColor"/>
+            <path d="M21 28L23 22H31L29 28H21Z" fill="#E63946"/>
+          </svg>
+        </div>
+        <div class="brand-text">
+          <span class="brand-name">FAWWAZ</span>
+          <span class="brand-sub">PERFORMANCE SHOP</span>
+        </div>
+      </a>
+
+      <nav class="main-nav" aria-label="Primary navigation">
+        <a href="#catalog" class="nav-link">Parts Catalog</a>
+        <a href="#categories" class="nav-link">Categories</a>
+        <a href="#builds" class="nav-link">Stage Bundles</a>
+        <button type="button" class="nav-link nav-btn" id="openOrdersBtn">
+          My Orders
+          <span class="nav-badge hidden" id="ordersBadge">0</span>
+        </button>
+      </nav>
+
+      <div class="header-actions">
+        <label class="currency-select-wrap" aria-label="Select currency">
+          <select id="currencySelect" class="currency-select">
+            <option value="MYR">MYR (RM)</option>
+            <option value="USD">USD ($)</option>
+            <option value="SGD">SGD (S$)</option>
+          </select>
+        </label>
+
+        <button type="button" class="icon-btn" id="openWishlistBtn" title="Saved Parts" aria-label="Saved Parts">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M20.84 4.61a5.5 5.5 0 0 0-7.78 0L12 5.67l-1.06-1.06a5.5 5.5 0 0 0-7.78 7.78l1.06 1.06L12 21.23l7.78-7.78 1.06-1.06a5.5 5.5 0 0 0 0-7.78z"></path>
+          </svg>
+          <span class="icon-badge hidden" id="wishlistBadge">0</span>
+        </button>
+
+        <button type="button" class="cart-trigger" id="openCartBtn" aria-label="Open shopping cart">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="9" cy="21" r="1"></circle>
+            <circle cx="20" cy="21" r="1"></circle>
+            <path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path>
+          </svg>
+          <span class="cart-trigger-label">Cart</span>
+          <span class="cart-count" id="cartBadge">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero">
+      <div class="hero-media">
+        <img src="assets/images/hero.jpg" alt="Fawwaz Performance Shop dark studio tuned sports coupe" class="hero-img" id="heroImg" />
+        <div class="hero-overlay"></div>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-eyebrow">
+          <span class="accent-bar"></span>
+          PRECISION MOTORSPORT HARDWARE &bull; EST. 2019
+        </div>
+        <h1 class="hero-title">
+          ENGINEERED<br />
+          FOR <span class="text-accent">PURE PACE</span>
+        </h1>
+        <p class="hero-copy">
+          Hand-picked turbochargers, titanium exhausts, forged wheels, coilovers, and track-proven braking systems. Configure fitment, stack dyno-verified gains, and check out seamlessly.
+        </p>
+
+        <!-- Garage Fitment Quick Bar -->
+        <div class="garage-card">
+          <div class="garage-label">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M14 16H9m10 0h3v-3.15a1 1 0 0 0-.84-.99L16 11l-2.7-3.6a1 1 0 0 0-.8-.4H5.24a2 2 0 0 0-1.8 1.1l-.8 1.63A6 6 0 0 0 2 12.42V16h2"></path>
+              <circle cx="6.5" cy="16.5" r="2.5"></circle>
+              <circle cx="16.5" cy="16.5" r="2.5"></circle>
+            </svg>
+            <span>SELECT YOUR VEHICLE</span>
+          </div>
+          <div class="garage-controls">
+            <select id="garageSelect" class="garage-select" aria-label="Select vehicle for fitment">
+              <option value="all">All Vehicles (Show Full Catalog)</option>
+            </select>
+            <a href="#catalog" class="btn btn-primary">
+              <span>Browse Parts</span>
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-metrics">
+          <div class="metric-item">
+            <span class="metric-value">12+</span>
+            <span class="metric-label">Track-Spec SKUs</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">4.9&#9733;</span>
+            <span class="metric-label">Driver Rating</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">24H</span>
+            <span class="metric-label">Express Dispatch</span>
+          </div>
+          <div class="metric-divider"></div>
+          <div class="metric-item">
+            <span class="metric-value">FPX &bull; QR</span>
+            <span class="metric-label">Instant Demo Pay</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Trust Strip -->
+    <section class="trust-strip">
+      <div class="container trust-grid">
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <div>
+            <strong>100% Authentic Parts</strong>
+            <span>Verified serial numbers &amp; warranty</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M13 2L3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+          </div>
+          <div>
+            <strong>Dyno-Verified Gains</strong>
+            <span>Real WHP &amp; weight savings per part</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="1" y="4" width="22" height="16" rx="2"/><line x1="1" y1="10" x2="23" y2="10"/></svg>
+          </div>
+          <div>
+            <strong>Flexible Payment</strong>
+            <span>Card, FPX, DuitNow QR &amp; Installment</span>
+          </div>
+        </div>
+        <div class="trust-item">
+          <div class="trust-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          </div>
+          <div>
+            <strong>Workshop Fitment</strong>
+            <span>Optional install at Shah Alam HQ</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Category Tiles -->
+    <section class="section" id="categories">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">SYSTEMS &amp; HARDWARE</span>
+            <h2 class="section-title">Shop by Category</h2>
+          </div>
+          <p class="section-subtitle">Click any category to filter the catalog immediately.</p>
+        </div>
+        <div class="category-grid" id="categoryGrid"></div>
+      </div>
+    </section>
+
+    <!-- Main Parts Catalog -->
+    <section class="section section-catalog" id="catalog">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">LIVE INVENTORY</span>
+            <h2 class="section-title">Performance Parts Catalog</h2>
+          </div>
+          <div class="catalog-stats">
+            <span id="resultsCount" class="mono">Showing 12 parts</span>
+            <span id="activeGarageTag" class="garage-active-tag hidden"></span>
+          </div>
+        </div>
+
+        <!-- Search & Filter Toolbar -->
+        <div class="toolbar">
+          <div class="search-box">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+              <circle cx="11" cy="11" r="8"></circle>
+              <line x1="21" y1="21" x2="16.65" y2="16.65"></line>
+            </svg>
+            <input type="text" id="searchInput" placeholder="Search turbo, exhaust, coilovers, SKU, or brand..." autocomplete="off" />
+            <button type="button" class="search-clear hidden" id="clearSearchBtn" aria-label="Clear search">&times;</button>
+          </div>
+
+          <div class="toolbar-controls">
+            <select id="brandFilter" class="control-select" aria-label="Filter by brand">
+              <option value="all">All Brands</option>
+            </select>
+
+            <select id="sortSelect" class="control-select" aria-label="Sort parts">
+              <option value="featured">Sort: Featured</option>
+              <option value="price-asc">Price: Low to High</option>
+              <option value="price-desc">Price: High to Low</option>
+              <option value="hp-desc">Highest HP Gain</option>
+              <option value="rating-desc">Highest Rated</option>
+            </select>
+
+            <label class="toggle-chip" title="Only show in-stock items">
+              <input type="checkbox" id="inStockOnly" />
+              <span>In Stock</span>
+            </label>
+
+            <button type="button" class="btn btn-ghost btn-sm" id="resetFiltersBtn">Reset</button>
+          </div>
+        </div>
+
+        <!-- Category Filter Pills -->
+        <div class="filter-pills" id="filterPills" role="tablist" aria-label="Filter parts by category"></div>
+
+        <!-- Product Grid -->
+        <div class="product-grid" id="productGrid"></div>
+
+        <!-- Empty State -->
+        <div class="empty-state hidden" id="emptyState">
+          <div class="empty-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+          </div>
+          <h3>No matching performance parts</h3>
+          <p>Try adjusting your search query, vehicle fitment filter, or brand selection.</p>
+          <button type="button" class="btn btn-primary" id="emptyResetBtn">Show All Parts</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Curated Stage Bundles -->
+    <section class="section section-bundles" id="builds">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <span class="section-kicker">ONE-CLICK BUILDS</span>
+            <h2 class="section-title">Stage Packages</h2>
+          </div>
+          <p class="section-subtitle">Proven part combinations curated by Fawwaz engineers. Add an entire stage straight to your cart.</p>
+        </div>
+        <div class="bundle-grid" id="bundleGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Floating Compare Tray -->
+  <div class="compare-tray hidden" id="compareTray">
+    <div class="container compare-tray-inner">
+      <div class="compare-tray-items" id="compareTrayItems"></div>
+      <div class="compare-tray-actions">
+        <button type="button" class="btn btn-ghost btn-sm" id="clearCompareBtn">Clear</button>
+        <button type="button" class="btn btn-primary btn-sm" id="openCompareBtn">Compare (<span id="compareCount">0</span>)</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <div class="brand">
+          <div class="brand-mark">
+            <svg viewBox="0 0 36 36" fill="none" aria-hidden="true">
+              <path d="M4 28L10 8H32L29.5 14H15L13.5 19H25L22.5 25H11.5L10.5 28H4Z" fill="currentColor"/>
+              <path d="M21 28L23 22H31L29 28H21Z" fill="#E63946"/>
+            </svg>
+          </div>
+          <div class="brand-text">
+            <span class="brand-name">FAWWAZ</span>
+            <span class="brand-sub">PERFORMANCE SHOP</span>
+          </div>
+        </div>
+        <p class="footer-desc">
+          Premium motorsport tuning parts, dyno-tested upgrades, and track-day essentials. Built for enthusiasts who refuse compromise.
+        </p>
+        <p class="footer-demo-note">
+          Demo application: Payments, order tracking, and inventory are simulated locally in your browser. No real charges occur.
+        </p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Workshop</h4>
+        <ul>
+          <li>No. 18, Jalan Teknologi 3/4</li>
+          <li>Seksyen 15, 40200 Shah Alam</li>
+          <li>Selangor, Malaysia</li>
+          <li>Tue – Sun: 10:00 AM – 7:00 PM</li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="#catalog">All Performance Parts</a></li>
+          <li><a href="#categories">Browse Categories</a></li>
+          <li><a href="#builds">Stage Packages</a></li>
+          <li><button type="button" class="footer-link-btn" id="footerOrdersBtn">Track My Orders</button></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Supported Demo Payments</h4>
+        <div class="pay-badges">
+          <span class="pay-badge">VISA</span>
+          <span class="pay-badge">MASTERCARD</span>
+          <span class="pay-badge">FPX</span>
+          <span class="pay-badge">DUITNOW QR</span>
+          <span class="pay-badge">TNG eWALLET</span>
+          <span class="pay-badge">GRABPAY</span>
+          <span class="pay-badge">0% SPLIT</span>
+        </div>
+        <div class="promo-hint">
+          Try promo code <code class="mono">FAWWAZ10</code> at checkout.
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <div class="container footer-bottom-inner">
+        <span>&copy; 2026 Fawwaz Performance Shop. All rights reserved.</span>
+        <span class="mono">v1.0 &bull; Interactive Demo</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============ PART DETAIL MODAL ============ -->
+  <div class="modal-backdrop hidden" id="productModal" role="dialog" aria-modal="true" aria-labelledby="pmTitle">
+    <div class="modal modal-lg">
+      <button type="button" class="modal-close" data-close="productModal" aria-label="Close part details">&times;</button>
+      <div class="pm-layout" id="productModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ COMPARE MODAL ============ -->
+  <div class="modal-backdrop hidden" id="compareModal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+    <div class="modal modal-lg">
+      <div class="modal-header">
+        <div>
+          <span class="section-kicker">SIDE-BY-SIDE</span>
+          <h3 id="compareTitle">Part Comparison</h3>
+        </div>
+        <button type="button" class="modal-close inline-close" data-close="compareModal" aria-label="Close comparison">&times;</button>
+      </div>
+      <div class="compare-table-wrap" id="compareModalBody"></div>
+    </div>
+  </div>
+
+  <!-- ============ SHOPPING CART DRAWER ============ -->
+  <div class="drawer-backdrop hidden" id="cartDrawer" role="dialog" aria-modal="true" aria-label="Shopping Cart">
+    <div class="drawer">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">YOUR BUILD</span>
+          <h3>Shopping Cart <span class="mono muted" id="cartHeaderCount">(0)</span></h3>
+        </div>
+        <button type="button" class="modal-close inline-close" data-close="cartDrawer" aria-label="Close cart">&times;</button>
+      </div>
+
+      <div class="shipping-progress" id="shippingProgress"></div>
+
+      <div class="drawer-body" id="cartItemsContainer"></div>
+
+      <div class="drawer-footer" id="cartFooter"></div>
+    </div>
+  </div>
+
+  <!-- ============ WISHLIST DRAWER ============ -->
+  <div class="drawer-backdrop hidden" id="wishlistDrawer" role="dialog" aria-modal="true" aria-label="Saved Parts">
+    <div class="drawer">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">GARAGE SHORTLIST</span>
+          <h3>Saved Parts</h3>
+        </div>
+        <button type="button" class="modal-close inline-close" data-close="wishlistDrawer" aria-label="Close saved parts">&times;</button>
+      </div>
+      <div class="drawer-body" id="wishlistContainer"></div>
+    </div>
+  </div>
+
+  <!-- ============ ORDERS DRAWER ============ -->
+  <div class="drawer-backdrop hidden" id="ordersDrawer" role="dialog" aria-modal="true" aria-label="My Orders">
+    <div class="drawer">
+      <div class="drawer-header">
+        <div>
+          <span class="section-kicker">PURCHASE HISTORY</span>
+          <h3>My Orders</h3>
+        </div>
+        <button type="button" class="modal-close inline-close" data-close="ordersDrawer" aria-label="Close orders">&times;</button>
+      </div>
+      <div class="drawer-body" id="ordersContainer"></div>
+    </div>
+  </div>
+
+  <!-- ============ CHECKOUT & PAYMENT MODAL ============ -->
+  <div class="modal-backdrop hidden" id="checkoutModal" role="dialog" aria-modal="true" aria-label="Checkout and Payment">
+    <div class="modal modal-xl">
+      <div class="modal-header checkout-header">
+        <div>
+          <span class="section-kicker">SECURE DEMO CHECKOUT</span>
+          <h3 id="checkoutTitle">Complete Your Order</h3>
+        </div>
+        <div class="checkout-steps" id="checkoutSteps">
+          <div class="step-pill active" data-step="1"><span>1</span> Shipping</div>
+          <div class="step-line"></div>
+          <div class="step-pill" data-step="2"><span>2</span> Payment</div>
+          <div class="step-line"></div>
+          <div class="step-pill" data-step="3"><span>3</span> Receipt</div>
+        </div>
+        <button type="button" class="modal-close inline-close" data-close="checkoutModal" aria-label="Close checkout">&times;</button>
+      </div>
+
+      <div class="checkout-body" id="checkoutBody"></div>
+    </div>
+  </div>
+
+  <!-- Processing Overlay -->
+  <div class="processing-overlay hidden" id="processingOverlay" aria-live="polite">
+    <div class="processing-card">
+      <div class="turbo-spinner" aria-hidden="true"></div>
+      <h3 id="processingTitle">Authorizing Payment...</h3>
+      <p id="processingSub">Contacting demo payment gateway. Please do not close this window.</p>
+      <div class="processing-bar"><div class="processing-bar-fill" id="processingBarFill"></div></div>
+    </div>
+  </div>
+
+  <!-- Toast Container -->
+  <div class="toast-container" id="toastContainer" aria-live="polite" aria-atomic="true"></div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

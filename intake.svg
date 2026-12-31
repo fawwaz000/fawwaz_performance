@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 800">
+  <defs>
+    <radialGradient id="bg" cx="50%" cy="46%" r="62%">
+      <stop offset="0%" stop-color="#222631"/>
+      <stop offset="56%" stop-color="#12151c"/>
+      <stop offset="100%" stop-color="#090b0f"/>
+    </radialGradient>
+    <pattern id="carbon" width="12" height="12" patternUnits="userSpaceOnUse">
+      <rect width="12" height="12" fill="#181b22"/>
+      <path d="M0 6 L6 0 L12 6 L6 12 Z" fill="#242934"/>
+      <path d="M0 0 L6 0 L0 6 Z" fill="#11141a"/>
+      <path d="M6 12 L12 6 L12 12 Z" fill="#11141a"/>
+    </pattern>
+    <linearGradient id="titanium" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e5eaf2"/>
+      <stop offset="35%" stop-color="#9aa3b2"/>
+      <stop offset="72%" stop-color="#5d6574"/>
+      <stop offset="100%" stop-color="#b4bcc9"/>
+    </linearGradient>
+    <linearGradient id="redCoupler" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#ff5a66"/>
+      <stop offset="45%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#8c141d"/>
+    </linearGradient>
+    <linearGradient id="filterBody" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#8d1720"/>
+      <stop offset="50%" stop-color="#e63946"/>
+      <stop offset="100%" stop-color="#6e0e16"/>
+    </linearGradient>
+    <filter id="shadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="22" stdDeviation="20" flood-color="#000" flood-opacity="0.75"/>
+    </filter>
+  </defs>
+
+  <rect width="800" height="800" fill="url(#bg)"/>
+  <ellipse cx="400" cy="610" rx="285" ry="26" fill="#000" opacity="0.65"/>
+
+  <g filter="url(#shadow)" transform="translate(0, 10)">
+    <!-- Satin titanium intake pipe -->
+    <path d="M510,335 C585,335 615,355 660,445 L615,472 C578,402 552,395 505,395 Z" fill="url(#titanium)" stroke="#dce3ee" stroke-width="1.5"/>
+    <!-- TIG weld ring -->
+    <ellipse cx="566" cy="368" rx="10" ry="30" transform="rotate(24 566 368)" fill="none" stroke="#c89b54" stroke-width="3" opacity="0.75"/>
+    <ellipse cx="628" cy="442" rx="12" ry="31" transform="rotate(58 628 442)" fill="#181c24" stroke="#cbd5e1" stroke-width="2"/>
+
+    <!-- Red silicone coupler -->
+    <rect x="448" y="316" width="76" height="94" rx="12" fill="url(#redCoupler)"/>
+    <!-- T-bolt stainless clamps -->
+    <rect x="458" y="312" width="11" height="102" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+    <rect x="504" y="312" width="11" height="102" rx="3" fill="#e2e8f0" stroke="#475569" stroke-width="1"/>
+
+    <!-- Sculpted Carbon Fiber Enclosed Airbox -->
+    <path d="M135,280 C165,210 275,205 355,235 L462,295 L462,430 L345,498 C255,525 155,485 125,405 Z"
+          fill="url(#carbon)" stroke="#525b6d" stroke-width="2.5"/>
+    <!-- Gloss clearcoat streak -->
+    <path d="M162,265 C225,218 310,224 415,282" fill="none" stroke="#ffffff" stroke-width="5" opacity="0.22" stroke-linecap="round"/>
+    <path d="M155,442 C215,488 292,494 380,455" fill="none" stroke="#e63946" stroke-width="2" opacity="0.35" stroke-linecap="round"/>
+
+    <!-- Circular airbox inlet & exposed conical pleated filter -->
+    <ellipse cx="195" cy="368" rx="74" ry="102" fill="#0d1015" stroke="#454e5e" stroke-width="4"/>
+    <ellipse cx="204" cy="368" rx="58" ry="86" fill="url(#filterBody)"/>
+    <!-- Pleat lines -->
+    <g stroke="#2d090c" stroke-width="3.2" opacity="0.85">
+      <line x1="204" y1="286" x2="204" y2="450"/>
+      <line x1="184" y1="292" x2="184" y2="444"/>
+      <line x1="224" y1="292" x2="224" y2="444"/>
+      <line x1="166" y1="308" x2="166" y2="428"/>
+      <line x1="242" y1="308" x2="242" y2="428"/>
+    </g>
+    <!-- Carbon center cone cap -->
+    <ellipse cx="194" cy="368" rx="22" ry="34" fill="#181c24" stroke="#64748b" stroke-width="2"/>
+  </g>
+</svg>
